@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "env": {},
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "permissions": {
+    "deny": ["Read(./.env)", "Read(./.env.*)", "Read(./secrets/**)"]
+  },
+  "enabledMcpjsonServers": [
+    "context7",
+    "firecrawl-mcp",
+    "kubernetes",
+    "github"
+  ],
+  "statusLine": {
+    "type": "command",
+    "command": "npx -y @owloops/claude-powerline@latest --style=powerline --theme=tokyo-night"
+  },
+  "enabledPlugins": {
+    "code-simplifier@claude-plugins-official": true,
+    "claude-md-management@claude-plugins-official": true,
+    "agent-sdk-dev@claude-plugins-official": true,
+    "plugin-dev@claude-plugins-official": true,
+    "claude-code-setup@claude-plugins-official": true,
+    "skill-creator@claude-plugins-official": true,
+    "ralph-loop@claude-plugins-official": false,
+    "pyright-lsp@claude-plugins-official": true,
+    "typescript-lsp@claude-plugins-official": true,
+    "jdtls-lsp@claude-plugins-official": true,
+    "elements-of-style@superpowers-marketplace": true,
+    "episodic-memory@superpowers-marketplace": true,
+    "double-shot-latte@superpowers-marketplace": false,
+    "superpowers@superpowers-marketplace": false,
+    "commit-commands@claude-plugins-official": true,
+    "marksman-lsp@lsp-cc-servers": true,
+    "kubernetes-lsp@lsp-cc-servers": true,
+    "research-pipeline@lsp-cc-servers": true
+    "linear@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "superpowers-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers-marketplace"
+      }
+    },
+    "lsp-cc-servers": {
+      "source": {
+        "source": "github",
+        "repo": "HugoPfeffer/lsp-cc-servers"
+      }
+    }
+  },
+  "plansDirectory": "/workspace/.claude/docs/plans",
+  "disabledMcpServers": [
+    "claude.ai Atlassian",
+    "claude.ai context7",
+    "claude.ai Kiwi.com",
+    "claude.ai Notion",
+    "claude.ai Trivago",
+    "claude.ai Vercel"
+  ],
+  "defaultMode": "default"
+}
